@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
         <div className="footer-section social">
           <h2>Sosyal Medya</h2>
-          <a href="https://www.instagram.com/kardelenngunel/?img_index=1" className="social-icon" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/haticegunel_healthybeauty/" className="social-icon" target="_blank" rel="noopener noreferrer">
             <Image src="/images/ıg.png" alt="Instagram Logo" width={32} height={32} style={{display:'inline-block',marginRight:8}} />
           </a>
           <a href="https://wa.me/905537363261" className="social-icon" target="_blank" rel="noopener noreferrer">
